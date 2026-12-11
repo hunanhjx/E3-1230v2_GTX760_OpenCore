@@ -955,9 +955,9 @@
 				<key>SystemAudioVolume</key>
 				<data>Rg==</data>
 				<key>boot-args</key>
-				<string>debug=0x100 keepsyms=1 alcid=5 -amfipassbeta revpatch=sbvmm,pci</string>
+				<string>debug=0x100 keepsyms=1 alcid=5 agdpmod=vit9696 -amfipassbeta revpatch=sbvmm,pci</string>
 				<key>csr-active-config</key>
-				<data>AwgAAA==</data>
+				<data>AwoAAA==</data>
 				<key>ForceDisplayRotationInEFI</key>
 				<integer>0</integer>
 				<key>prev-lang:kbd</key>
